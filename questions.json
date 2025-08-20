@@ -1,0 +1,509 @@
+[
+  {
+    "question": "Quelle est la capitale de la France ?",
+    "options": ["Paris", "Lyon", "Marseille", "Bordeaux"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel est le plus grand océan du monde ?",
+    "options": ["Atlantique", "Arctique", "Pacifique", "Indien"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Qui a peint la Joconde ?",
+    "options": ["Michel-Ange", "Leonard de Vinci", "Raphaël", "Picasso"],
+    "correctIndex": 1
+  },
+  {
+    "question": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+    "options": ["1965", "1969", "1972", "1959"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la formule chimique de l’eau ?",
+    "options": ["CO2", "H2O", "O2", "NaCl"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel pays a remporté la Coupe du Monde de football 2018 ?",
+    "options": ["Allemagne", "Brésil", "France", "Argentine"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Combien de continents y a-t-il sur Terre ?",
+    "options": ["5", "6", "7", "8"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est le plus grand désert du monde ?",
+    "options": ["Sahara", "Antarctique", "Gobi", "Kalahari"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le symbole chimique de l’or ?",
+    "options": ["Ag", "Au", "Fe", "Pb"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qui est l’auteur de 'Les Misérables' ?",
+    "options": ["Victor Hugo", "Émile Zola", "Gustave Flaubert", "Molière"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quelle planète est surnommée la planète rouge ?",
+    "options": ["Mars", "Jupiter", "Venus", "Mercure"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Combien font 7 x 8 ?",
+    "options": ["54", "56", "64", "58"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la langue officielle du Brésil ?",
+    "options": ["Espagnol", "Portugais", "Français", "Anglais"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le plus grand mammifère terrestre ?",
+    "options": ["Éléphant d’Afrique", "Girafe", "Rhinocéros", "Baleine bleue"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quelle est la capitale du Japon ?",
+    "options": ["Kyoto", "Osaka", "Tokyo", "Hiroshima"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Qui a inventé l’ampoule électrique ?",
+    "options": ["Nikola Tesla", "Thomas Edison", "Alexander Graham Bell", "Benjamin Franklin"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Combien de joueurs y a-t-il dans une équipe de football sur le terrain ?",
+    "options": ["9", "10", "11", "12"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est le plus long fleuve du monde ?",
+    "options": ["Nil", "Amazone", "Yangzi Jiang", "Mississippi"],
+    "correctIndex":
+  },
+  {
+    "question": "Quelle est la monnaie officielle du Royaume-Uni ?",
+    "options": ["Euro", "Livre sterling", "Dollar", "Franc"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qui a écrit 'Roméo et Juliette' ?",
+    "options": ["Molière", "Shakespeare", "Victor Hugo", "Cervantès"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel métal est liquide à température ambiante ?",
+    "options": ["Fer", "Mercure", "Aluminium", "Cuivre"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la capitale du Canada ?",
+    "options": ["Toronto", "Vancouver", "Ottawa", "Montréal"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est l’organe qui pompe le sang dans le corps humain ?",
+    "options": ["Poumon", "Foie", "Cœur", "Reins"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la devise de la République française ?",
+    "options": ["Travail, Famille, Patrie", "Liberté, Égalité, Fraternité", "Force, Honneur, Gloire", "Paix, Justice, Unité"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel langage est principalement utilisé pour créer des pages web dynamiques côté client ?",
+    "options": ["Java", "PHP", "JavaScript", "Python"],
+    "correctIndex": 2
+  },
+
+
+  {
+    "question": "Quel est le plus petit pays du monde ?",
+    "options": ["Monaco", "Vatican", "Liechtenstein", "Malte"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la capitale de l’Australie ?",
+    "options": ["Sydney", "Canberra", "Melbourne", "Perth"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Combien de côtés a un hexagone ?",
+    "options": ["5", "6", "7", "8"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qui a développé la théorie de la relativité ?",
+    "options": ["Isaac Newton", "Albert Einstein", "Galilée", "Stephen Hawking"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le symbole chimique du sodium ?",
+    "options": ["Na", "So", "Sd", "Sn"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quelle est la capitale de l’Italie ?",
+    "options": ["Rome", "Milan", "Venise", "Florence"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quelle est la planète la plus proche du Soleil ?",
+    "options": ["Vénus", "Mercure", "Terre", "Mars"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Combien d’états composent les États-Unis d’Amérique ?",
+    "options": ["48", "49", "50", "52"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est l’animal terrestre le plus rapide ?",
+    "options": ["Guépard", "Lion", "Gazelle", "Cheval"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qui a écrit 'Le Petit Prince' ?",
+    "options": ["Victor Hugo", "Antoine de Saint-Exupéry", "Jean de La Fontaine", "Jules Verne"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la capitale de l’Espagne ?",
+    "options": ["Barcelone", "Madrid", "Séville", "Valence"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le langage utilisé principalement pour les bases de données relationnelles ?",
+    "options": ["Python", "SQL", "C++", "R"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel gaz les plantes absorbent-elles pour produire de l’oxygène ?",
+    "options": ["Oxygène", "Hydrogène", "Carbone", "Dioxyde de carbone"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Quelle est la couleur du sang à l’intérieur du corps humain ?",
+    "options": ["Bleu", "Rouge", "Vert", "Violet"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le pays le plus peuplé du monde (2025) ?",
+    "options": ["Chine", "Inde", "États-Unis", "Indonésie"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le plus grand animal marin ?",
+    "options": ["Requin blanc", "Orque", "Baleine bleue", "Calmar géant"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Qui a inventé le téléphone ?",
+    "options": ["Nikola Tesla", "Alexander Graham Bell", "Thomas Edison", "Benjamin Franklin"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Combien de couleurs y a-t-il dans un arc-en-ciel ?",
+    "options": ["6", "7", "8", "9"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel pays est surnommé 'le pays du Soleil levant' ?",
+    "options": ["Chine", "Thaïlande", "Japon", "Corée du Sud"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel sport est associé à Roland-Garros ?",
+    "options": ["Tennis", "Football", "Rugby", "Basketball"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel est le plus grand organe du corps humain ?",
+    "options": ["Cœur", "Peau", "Foie", "Poumon"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Combien de jours y a-t-il dans une année bissextile ?",
+    "options": ["364", "365", "366", "367"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la capitale de l’Égypte ?",
+    "options": ["Alexandrie", "Le Caire", "Gizeh", "Louxor"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qui est l’auteur de '1984' ?",
+    "options": ["George Orwell", "Aldous Huxley", "Ray Bradbury", "Mark Twain"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quelle est l’unité de mesure de la force ?",
+    "options": ["Newton", "Joule", "Pascal", "Watt"],
+    "correctIndex": 0
+  },
+
+  {
+    "question": "Quel est l’océan qui borde la côte est des États-Unis ?",
+    "options": ["Pacifique", "Atlantique", "Arctique", "Indien"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qui est l’auteur de 'L’Odyssée' ?",
+    "options": ["Homère", "Platon", "Aristote", "Sophocle"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel est l’élément chimique dont le symbole est O ?",
+    "options": ["Or", "Oxygène", "Osmium", "Ozone"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la capitale de la Russie ?",
+    "options": ["Saint-Pétersbourg", "Moscou", "Kazan", "Novossibirsk"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le plus haut sommet du monde ?",
+    "options": ["Mont Everest", "K2", "Kilimandjaro", "Mont Blanc"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qui a peint 'La Nuit étoilée' ?",
+    "options": ["Claude Monet", "Pablo Picasso", "Vincent Van Gogh", "Edvard Munch"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Combien de cordes a une guitare classique ?",
+    "options": ["4", "5", "6", "7"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel pays a organisé les Jeux Olympiques d’été en 2024 ?",
+    "options": ["Japon", "France", "États-Unis", "Italie"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la langue la plus parlée dans le monde en 2025 ?",
+    "options": ["Anglais", "Espagnol", "Mandarin", "Hindi"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la capitale de l’Inde ?",
+    "options": ["Bombay", "New Delhi", "Calcutta", "Bangalore"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Combien de pattes a une araignée ?",
+    "options": ["6", "8", "10", "12"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qui est connu comme le père de l’informatique ?",
+    "options": ["Alan Turing", "Bill Gates", "Charles Babbage", "Steve Jobs"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est l’organe qui filtre le sang dans le corps humain ?",
+    "options": ["Foie", "Cœur", "Poumons", "Reins"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Quel est l’instrument utilisé pour mesurer la température ?",
+    "options": ["Baromètre", "Thermomètre", "Manomètre", "Altimètre"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le nom de la galaxie où se trouve la Terre ?",
+    "options": ["Andromède", "Voie lactée", "M33", "Magellan"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel sport utilise un ballon ovale ?",
+    "options": ["Football", "Basketball", "Rugby", "Handball"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la capitale de la Grèce ?",
+    "options": ["Athènes", "Sparte", "Thessalonique", "Rhodes"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel est l’inventeur de l’avion avec les frères Wright ?",
+    "options": ["Orville et Wilbur", "Nikola et Tesla", "Edison et Bell", "Lumière et Lumière"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quelle est la durée d’un match de football (hors prolongation) ?",
+    "options": ["80 minutes", "90 minutes", "100 minutes", "120 minutes"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est l’organe responsable de la vision ?",
+    "options": ["Cerveau", "Œil", "Oreille", "Nez"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le pays d’origine du tango ?",
+    "options": ["Espagne", "Brésil", "Argentine", "Portugal"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est le nom du premier homme dans l’espace ?",
+    "options": ["Neil Armstrong", "Youri Gagarine", "Buzz Aldrin", "Alan Shepard"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le métal utilisé dans les fils électriques ?",
+    "options": ["Fer", "Aluminium", "Cuivre", "Plomb"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la capitale de la Turquie ?",
+    "options": ["Istanbul", "Ankara", "Izmir", "Bursa"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le résultat de 15 ÷ 3 ?",
+    "options": ["4", "5", "6", "7"],
+    "correctIndex": 1
+  },
+
+
+  {
+    "question": "Quelle est la capitale du Portugal ?",
+    "options": ["Porto", "Lisbonne", "Madrid", "Coimbra"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le plus grand océanographe français, inventeur de la Calypso ?",
+    "options": ["Jean-Yves Cousteau", "Jacques Cartier", "Jacques-Yves Cousteau", "Louis Pasteur"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est l’instrument de musique avec des touches noires et blanches ?",
+    "options": ["Violon", "Guitare", "Piano", "Harpe"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la capitale de la Chine ?",
+    "options": ["Pékin", "Shanghai", "Hong Kong", "Canton"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel gaz les humains expirent-ils principalement ?",
+    "options": ["Oxygène", "Azote", "Dioxyde de carbone", "Hydrogène"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la planète la plus grande du système solaire ?",
+    "options": ["Saturne", "Neptune", "Jupiter", "Uranus"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Combien y a-t-il de zéros dans un milliard ?",
+    "options": ["6", "7", "8", "9"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Quel est le peintre célèbre pour ses Nymphéas ?",
+    "options": ["Claude Monet", "Édouard Manet", "Paul Cézanne", "Henri Matisse"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel pays a remporté la Coupe du Monde de football 2022 ?",
+    "options": ["France", "Brésil", "Argentine", "Allemagne"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est l’animal emblème de l’Australie ?",
+    "options": ["Koala", "Kangourou", "Émeu", "Dingo"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la langue officielle de l’Algérie ?",
+    "options": ["Français", "Arabe", "Anglais", "Espagnol"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est l’os le plus long du corps humain ?",
+    "options": ["Tibia", "Fémur", "Humérus", "Radius"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la capitale de la Corée du Sud ?",
+    "options": ["Séoul", "Pyongyang", "Busan", "Incheon"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Combien de cœurs a une pieuvre ?",
+    "options": ["1", "2", "3", "4"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel scientifique a découvert la pénicilline ?",
+    "options": ["Louis Pasteur", "Alexander Fleming", "Marie Curie", "Joseph Lister"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la monnaie officielle du Japon ?",
+    "options": ["Yuan", "Won", "Yen", "Ringgit"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quelle est la capitale du Maroc ?",
+    "options": ["Marrakech", "Casablanca", "Rabat", "Fès"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est l’organe qui produit l’insuline ?",
+    "options": ["Pancréas", "Foie", "Rate", "Reins"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel est le pays d’origine du pizza moderne ?",
+    "options": ["France", "Grèce", "Italie", "Espagne"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Quel est le résultat de 9 x 9 ?",
+    "options": ["72", "81", "99", "90"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la capitale de l’Argentine ?",
+    "options": ["Buenos Aires", "Cordoba", "Santiago", "Rosario"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quel sport est pratiqué au Tour de France ?",
+    "options": ["Course à pied", "Cyclisme", "Automobile", "Natation"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quel est le symbole chimique du fer ?",
+    "options": ["Fr", "Fe", "Ir", "F"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qui est le dieu principal de la mythologie grecque ?",
+    "options": ["Hadès", "Zeus", "Poséidon", "Apollon"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quelle est la capitale du Sénégal ?",
+    "options": ["Dakar", "Saint-Louis", "Bamako", "Abidjan"],
+    "correctIndex": 0
+  }
+]
+
+
